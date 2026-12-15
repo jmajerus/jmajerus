@@ -1,4 +1,4 @@
-### Authoring MCP Suite — [authoring-ops.majerus.us](https://authoring-ops.majerus.us/)
+### Authoring MCP Suite 
 
 Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and semantic publishing tools for researching and writing from a personal library.
 
@@ -23,7 +23,7 @@ Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and seman
 
 </details>
 
-### Persistent Identifiers — [id.linkcite.org](https://id.linkcite.org/)
+### Persistent Identifiers 
 
 [**id-linkcite**](https://github.com/jmajerus/id-linkcite) ([site](https://id.linkcite.org/) · [SPARQL](https://id.linkcite.org/sparql/)) — Persistent IRI resolver for published SKOS/RDF vocabularies (including IASP), serving HTML reader pages or RDF (Turtle, JSON-LD, N-Triples) via Trifid and Oxigraph.
 
