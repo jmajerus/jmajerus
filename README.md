@@ -1,5 +1,3 @@
-A quick index of grouped projects and selected writing—see [Repositories](https://github.com/jmajerus?tab=repositories) for the full list or [john.majerus.us](http://john.majerus.us) for more.
-
 ### Authoring MCP Suite — [authoring-ops.majerus.us](https://authoring-ops.majerus.us/)
 
 Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and semantic publishing tools for researching and writing from a personal library.
