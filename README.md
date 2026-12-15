@@ -1,6 +1,6 @@
 A quick index of grouped projects and selected writing—see [Repositories](https://github.com/jmajerus?tab=repositories) for the full list or [john.majerus.us](http://john.majerus.us) for more.
 
-#### Authoring MCP Suite — [authoring-ops.majerus.us](https://authoring-ops.majerus.us/)
+### Authoring MCP Suite — [authoring-ops.majerus.us](https://authoring-ops.majerus.us/)
 
 Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and semantic publishing tools for researching and writing from a personal library.
 
@@ -25,11 +25,11 @@ Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and seman
 
 </details>
 
-#### Persistent Identifiers — [id.linkcite.org](https://id.linkcite.org/)
+### Persistent Identifiers — [id.linkcite.org](https://id.linkcite.org/)
 
 [**id-linkcite**](https://github.com/jmajerus/id-linkcite) ([site](https://id.linkcite.org/) · [SPARQL](https://id.linkcite.org/sparql/)) — Persistent IRI resolver for published SKOS/RDF vocabularies (including IASP), serving HTML reader pages or RDF (Turtle, JSON-LD, N-Triples) via Trifid and Oxigraph.
 
-#### Other Projects & Writing
+### Other Projects & Writing
 
 * **Position Papers & Proposals:** [write-domain-scoping](https://github.com/jmajerus/write-domain-scoping) · [tool-catalog-binding](https://github.com/jmajerus/tool-catalog-binding) · [smart-home-safety-framework](https://github.com/jmajerus/smart-home-safety-framework) · [ai-memory-management](https://github.com/jmajerus/ai-memory-management) · [infrastructure-mode-dns](https://github.com/jmajerus/infrastructure-mode-dns)
 * **Games & Web Tools:** [concept-clusters](https://github.com/jmajerus/concept-clusters) · [letter-punk](https://github.com/jmajerus/letter-punk) · [marquee-generator-web](https://github.com/jmajerus/marquee-generator-web)
