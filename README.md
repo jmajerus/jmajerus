@@ -30,5 +30,5 @@ Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and seman
 ### Other Projects & Writing
 
 * **Position Papers & Proposals:** [write-domain-scoping](https://github.com/jmajerus/write-domain-scoping) · [tool-catalog-binding](https://github.com/jmajerus/tool-catalog-binding) · [smart-home-safety-framework](https://github.com/jmajerus/smart-home-safety-framework) · [ai-memory-management](https://github.com/jmajerus/ai-memory-management) · [infrastructure-mode-dns](https://github.com/jmajerus/infrastructure-mode-dns)
-* **Games & Web Tools:** [concept-clusters](https://github.com/jmajerus/concept-clusters) · [letter-punk](https://github.com/jmajerus/letter-punk) · [marquee-generator-web](https://github.com/jmajerus/marquee-generator-web)
+* **Games & Web Tools:** [concept-clusters](https://github.com/jmajerus/concept-clusters) ([play](http://clusters.majerus.us)) · [letter-punk](https://github.com/jmajerus/letter-punk) ([play](https://letter-punk.jmajerus.workers.dev/)) · [marquee-generator-web](https://github.com/jmajerus/marquee-generator-web) ([site](https://agreeable-sky-0b2ab0210.5.azurestaticapps.net/))
 * **Embedded & Hardware:** [vehicle_auxilliary_power](https://github.com/jmajerus/vehicle_auxilliary_power)
