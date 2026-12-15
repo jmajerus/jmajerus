@@ -25,9 +25,12 @@ Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and seman
 
 </details>
 
+#### Persistent Identifiers — [id.linkcite.org](https://id.linkcite.org/)
+
+[**id-linkcite**](https://github.com/jmajerus/id-linkcite) ([site](https://id.linkcite.org/) · [SPARQL](https://id.linkcite.org/sparql/)) — Persistent IRI resolver for published SKOS/RDF vocabularies (including IASP), serving HTML reader pages or RDF (Turtle, JSON-LD, N-Triples) via Trifid and Oxigraph.
+
 #### Other Projects & Writing
 
-* **Linked Data & Taxonomy:** [id-linkcite](https://github.com/jmajerus/id-linkcite) · [concept-clusters](https://github.com/jmajerus/concept-clusters)
 * **Position Papers & Proposals:** [write-domain-scoping](https://github.com/jmajerus/write-domain-scoping) · [tool-catalog-binding](https://github.com/jmajerus/tool-catalog-binding) · [smart-home-safety-framework](https://github.com/jmajerus/smart-home-safety-framework) · [ai-memory-management](https://github.com/jmajerus/ai-memory-management) · [infrastructure-mode-dns](https://github.com/jmajerus/infrastructure-mode-dns)
-* **Games & Web Tools:** [letter-punk](https://github.com/jmajerus/letter-punk) · [marquee-generator-web](https://github.com/jmajerus/marquee-generator-web)
+* **Games & Web Tools:** [concept-clusters](https://github.com/jmajerus/concept-clusters) · [letter-punk](https://github.com/jmajerus/letter-punk) · [marquee-generator-web](https://github.com/jmajerus/marquee-generator-web)
 * **Embedded & Hardware:** [vehicle_auxilliary_power](https://github.com/jmajerus/vehicle_auxilliary_power)
