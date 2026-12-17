@@ -5,7 +5,7 @@ Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and seman
 | Layer | Repositories & Live Services |
 | :--- | :--- |
 | **Portal & Skills** | [**authoring-ops-mcp**](https://github.com/jmajerus/authoring-ops-mcp) ([dashboard](https://authoring-ops.majerus.us/) · [tools](https://authoring-ops.majerus.us/tools) · [skills](https://authoring-ops.majerus.us/skills)) · [**authoring-skills**](https://github.com/jmajerus/authoring-skills) |
-| **Library & Knowledge** | [**holdings-mcp**](https://github.com/jmajerus/holdings-mcp) ([site](https://holdings.majerus.us/)) · [**corpus-mcp**](https://github.com/jmajerus/corpus-mcp) ([site](https://corpus.majerus.us/)) · [**papers-mcp**](https://github.com/jmajerus/papers-mcp) ([site](https://papers.majerus.us/))<br>[**quote-mcp**](https://github.com/jmajerus/quote-mcp) ([site](https://quotes.majerus.us/)) · [**terminology-mcp**](https://github.com/jmajerus/terminology-mcp) ([site](https://terminology.majerus.us/)) · [**provenance-mcp**](https://github.com/jmajerus/provenance-mcp) ([site](https://provenance.majerus.us/)) |
+| **Library & Knowledge** | [**holdings-mcp**](https://github.com/jmajerus/holdings-mcp) ([site](https://holdings.majerus.us/)) · [**corpus-mcp**](https://github.com/jmajerus/corpus-mcp) ([site](https://corpus.majerus.us/)) · [**papers-mcp**](https://github.com/jmajerus/papers-mcp) ([site](https://papers.majerus.us/)) · [**readings-mcp**](https://github.com/jmajerus/readings-mcp)<br>[**quote-mcp**](https://github.com/jmajerus/quote-mcp) ([site](https://quotes.majerus.us/)) · [**terminology-mcp**](https://github.com/jmajerus/terminology-mcp) ([site](https://terminology.majerus.us/)) · [**provenance-mcp**](https://github.com/jmajerus/provenance-mcp) ([site](https://provenance.majerus.us/)) |
 | **IASP Publishing** | [**iasp**](https://github.com/jmajerus/iasp) *(spec)* · [**iasp-mcp**](https://github.com/jmajerus/iasp-mcp) ([site](https://iasp.majerus.us/)) · [**iasp-build**](https://github.com/jmajerus/iasp-build) *(Pandoc pipeline)* |
 
 <details>
@@ -16,6 +16,7 @@ Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and seman
 * **holdings-mcp** — Unified work lookup across media ("what do I have, and in what form?")
 * **corpus-mcp** — Search, read, and cite books in a Calibre library
 * **papers-mcp** — Search, read, and cite scholarly papers in Zotero
+* **readings-mcp** — Search, read, and cite articles, web pages, and scanned book chapters
 * **quote-mcp** — Searchable quotation library with semantic tagging
 * **terminology-mcp** — Master taxonomy server (schemes, concept sets, and shared changelog)
 * **provenance-mcp** — Shared AI provenance service: stamps, client identification, and credit rules
@@ -29,6 +30,6 @@ Modular [MCP](https://modelcontextprotocol.io/) servers, agent skills, and seman
 
 ### Other Projects & Writing
 
-* **Position Papers & Proposals:** [write-domain-scoping](https://github.com/jmajerus/write-domain-scoping) · [tool-catalog-binding](https://github.com/jmajerus/tool-catalog-binding) · [smart-home-safety-framework](https://github.com/jmajerus/smart-home-safety-framework) · [ai-memory-management](https://github.com/jmajerus/ai-memory-management) · [infrastructure-mode-dns](https://github.com/jmajerus/infrastructure-mode-dns)
+* **Position Papers & Proposals:** [write-domain-scoping](https://github.com/jmajerus/write-domain-scoping) · [tool-catalog-binding](https://github.com/jmajerus/tool-catalog-binding) · [smart-home-safety-framework](https://github.com/jmajerus/smart-home-safety-framework) · [infrastructure-mode-dns](https://github.com/jmajerus/infrastructure-mode-dns)
 * **Games & Web Tools:** [concept-clusters](https://github.com/jmajerus/concept-clusters) ([play](http://clusters.majerus.us)) · [letter-punk](https://github.com/jmajerus/letter-punk) ([play](https://letter-punk.jmajerus.workers.dev/)) · [marquee-generator-web](https://github.com/jmajerus/marquee-generator-web) ([site](https://agreeable-sky-0b2ab0210.5.azurestaticapps.net/))
 * **Embedded & Hardware:** [vehicle_auxilliary_power](https://github.com/jmajerus/vehicle_auxilliary_power)
